@@ -10,7 +10,7 @@ Everything needed to run and evaluate a 90-minute orientation for new student wo
 
 ## Links
 
-- **Canva designs:** https://canva.link/h6y1m0xps5fqzij
+- **Canva slides:** https://canva.link/h6y1m0xps5fqzij
 - **QuestionPro survey:** https://asu.questionpro.com/t/Ad3mkZBAfE4
 
 ## What's inside
